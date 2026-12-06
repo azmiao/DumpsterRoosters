@@ -95,7 +95,7 @@ local function boot(config)
     return game
 end
 
-for _, case in ipairs({ {5, 0}, {6, 1}, {11, 1}, {12, 2}, {16, 2}, {17, 3}, {21, 3}, {22, 4}, {41, 7}, {42, 8}, {250, 8} }) do
+for _, case in ipairs({ {1, 0}, {5, 0}, {6, 1}, {10, 1}, {11, 2}, {15, 2}, {16, 3}, {20, 3}, {21, 4}, {40, 7}, {41, 8}, {250, 8} }) do
     local game = boot()
     local players, expected = case[1], case[2]
     game.newRound(players)
